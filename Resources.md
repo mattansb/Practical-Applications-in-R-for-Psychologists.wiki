@@ -1,0 +1,34 @@
+# Free online books & courses
+- **R for Data Science** | [r4ds.had.co.nz/](r4ds.had.co.nz/)  
+- **Learning Statistics with R** | [learningstatisticswithr.com](learningstatisticswithr.com/)  
+- **R for Psychological Science** | [psyr.org](psyr.org/)  
+- **Statistical Thinking for the 21st Century** | [statsthinking21.org](statsthinking21.org/)  
+- **RBootcamp** | [r-bootcamp.netlify.app](https://r-bootcamp.netlify.app/)
+
+## Other Collections:
+- https://ajwills72.github.io/rminr/rminrinpsy.html
+- https://github.com/Joscelinrocha/Learning-R-Resources
+- https://www.learnr4free.com/
+
+## On YouTube
+- Video lectures by *Yoav Kessler* | [Intro to `R` (Hebrew)](youtube.com/watch?v=SCle_ER6iYc&list=PLzByNWH2VRoppRnTrJfes0DMz3aeoAhXy)  
+- Video lectures by [*Danielle Navarro*](http://djnavarro.net/teaching/).
+
+## Cheat sheets
+- [RStudio cheat sheets](rstudio.com/resources/cheatsheets/)  
+- `ggplot2`:
+  - [aesthetics cheat sheet](https://drive.google.com/file/d/1Dvul1p6TYH6gWJzZRwpE0YX1dO0hDF-b/view)
+  - [theme cheat sheet](https://github.com/isabellabenabaye/ggplot2-reference/blob/master/README.md)
+- [Overview of modelling packages](http://htmlpreview.github.io/?https://github.com/strengejacke/mixed-models-snippets/blob/master/overview_modelling_packages.html)
+
+
+
+# Stay up-to-date
+- **R-bloggers** | [r-bloggers.com](r-bloggers.com/)  
+- **Twitter** | [#rstats](twitter.com/search?q=%23rstats)
+
+# Getting Help
+
+- [Getting-help Guide >>](blog.rsquaredacademy.com/getting-help-in-r-updated/)  
+- [`R` Search engine >>](rseek.org/)  
+
