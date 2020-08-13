@@ -11,8 +11,8 @@
 - https://www.learnr4free.com/
 
 ## On YouTube
-- Video lectures by *Yoav Kessler* | [Intro to `R` (Hebrew)](youtube.com/watch?v=SCle_ER6iYc&list=PLzByNWH2VRoppRnTrJfes0DMz3aeoAhXy)  
-- Video lectures by [*Danielle Navarro*](http://djnavarro.net/teaching/).
+- Video lectures by *Yoav Kessler* | [Intro to `R` (Hebrew)](http://www.youtube.com/watch?v=SCle_ER6iYc&list=PLzByNWH2VRoppRnTrJfes0DMz3aeoAhXy)  
+- Video lectures by [*Danielle Navarro*](https://www.youtube.com/channel/UCfNGzUFfsy_3udMY8UyaqBA).
 
 ## Cheat sheets
 - [RStudio cheat sheets](https://rstudio.com/resources/cheatsheets/)  
