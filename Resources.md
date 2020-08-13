@@ -1,7 +1,7 @@
 # Free online books & courses
 - **R for Data Science** | [r4ds.had.co.nz/](https://r4ds.had.co.nz/)  
 - **Learning Statistics with R** | [learningstatisticswithr.com](https://learningstatisticswithr.com/)  
-- **R for Psychological Science** | [psyr.org](https://psyr.org/)  
+- **R for Psychological Science** | [psyr.djnavarro.net/](http://psyr.djnavarro.net/)  
 - **Statistical Thinking for the 21st Century** | [statsthinking21.org](https://statsthinking21.org/)  
 - **RBootcamp** | [r-bootcamp.netlify.app](https://r-bootcamp.netlify.app/)
 
