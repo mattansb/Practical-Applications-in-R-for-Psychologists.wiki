@@ -15,7 +15,7 @@
 - Video lectures by [*Danielle Navarro*](http://djnavarro.net/teaching/).
 
 ## Cheat sheets
-- [RStudio cheat sheets](rstudio.com/resources/cheatsheets/)  
+- [RStudio cheat sheets](https://rstudio.com/resources/cheatsheets/)  
 - `ggplot2`:
   - [aesthetics cheat sheet](https://drive.google.com/file/d/1Dvul1p6TYH6gWJzZRwpE0YX1dO0hDF-b/view)
   - [theme cheat sheet](https://github.com/isabellabenabaye/ggplot2-reference/blob/master/README.md)
@@ -24,11 +24,11 @@
 
 
 # Stay up-to-date
-- **R-bloggers** | [r-bloggers.com](r-bloggers.com/)  
-- **Twitter** | [#rstats](twitter.com/search?q=%23rstats)
+- **R-bloggers** | [r-bloggers.com](https://www.r-bloggers.com/)  
+- **Twitter** | [#rstats](https://twitter.com/search?q=%23rstats)
 
 # Getting Help
 
-- [Getting-help Guide >>](blog.rsquaredacademy.com/getting-help-in-r-updated/)  
-- [`R` Search engine >>](rseek.org/)  
+- [Getting-help Guide >>](https://blog.rsquaredacademy.com/getting-help-in-r-updated/)  
+- [`R` Search engine >>](https://rseek.org/)  
 
