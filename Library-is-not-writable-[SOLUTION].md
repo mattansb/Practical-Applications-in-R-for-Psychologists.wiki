@@ -1,3 +1,5 @@
+# The Problem
+
 When trying to install a package you get the an error similar to this:
 
 ```
@@ -8,13 +10,30 @@ Warning in install.packages :
 Error in install.packages : unable to create '<path>\?????'
 ```
 
-### Why does this happen?
+## Why does this happen?
 
-Seems like you don't have writing permissions to the default folder, and **`R`** is not able to create a new folder - possible due to the default path having non ASCII letters? (This happens to my students with Hebrew paths.)
+Seems like you don't have writing permissions to the default folder, and **`R`** is not able to create a new folder - possibly due to the default path having non ASCII letters? (This happens to my students with Hebrew paths.)
 
-### How to solve
+# Solution(s)
 
-This solution is based on [this awesome guide](https://www.accelebrate.com/library/how-to-articles/r-rstudio-library).
+## 1. Always run as administrator
+
+<sub>This solution is based on [this guide](https://www.windowscentral.com/how-set-apps-always-run-administrator-windows-10).</sub>
+
+1. Open Start and search for *RStudio*.
+2. Right-click the top result, and select *Open file location*.
+3. Right-click the app shortcut and select *Properties*.
+4. Click on the *Shortcut* tab, then on the *Advanced* button.
+5. **Check the *Run as administrator* option.**
+6. Click the *OK* button, then the *Apply* button, and finally the *OK* button.
+
+Done.
+
+If *this* doesn't work, try the next solution.
+
+## 2. Use custom r library
+
+<sub>This solution is based on [this awesome guide](https://www.accelebrate.com/library/how-to-articles/r-rstudio-library).</sub>
 
 1. ***Create a folder***  
 
@@ -25,6 +44,7 @@ It should also be comprised of only base English letters.
 2. ***Open `R` / Rstudio [as admin](https://www.itechtics.com/run-programs-administrator/)***
 
 3. ***Run in R console***  
+
 ```R
 file.edit(file.path(R.home(component = "home"), "library", "base", "R", "Rprofile"))
 ```
