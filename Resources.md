@@ -21,6 +21,11 @@
   - [theme cheat sheet](https://github.com/isabellabenabaye/ggplot2-reference/blob/master/README.md)
 - [Overview of modelling packages](http://htmlpreview.github.io/?https://github.com/strengejacke/mixed-models-snippets/blob/master/overview_modelling_packages.html)
 
+# Advnace Topics
+- **R Markdwon** | [On bookdown.org](https://bookdown.org/yihui/rmarkdown/)
+- **Shiny Apps / Dashbords** | [mastering-shiny.org](https://mastering-shiny.org/)
+
+Even more on [bookdown.org](https://bookdown.org/)
 
 
 # Stay up-to-date
