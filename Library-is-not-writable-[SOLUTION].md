@@ -16,16 +16,20 @@ Seems like you don't have writing permissions to the default folder, and **`R`**
 
 # Solution(s)
 
+(These have only been tested on Windows...)
+
 ## 1. Always run as administrator
 
 <sub>This solution is based on [this guide](https://www.windowscentral.com/how-set-apps-always-run-administrator-windows-10).</sub>
 
-1. Open Start and search for *RStudio*.
+1. Close all windows of R or Rstudio.
+1. Open Start and search for `RStudio`.
 2. Right-click the top result, and select *Open file location*.
 3. Right-click the app shortcut and select *Properties*.
 4. Click on the *Shortcut* tab, then on the *Advanced* button.
 5. **Check the *Run as administrator* option.**
 6. Click the *OK* button, then the *Apply* button, and finally the *OK* button.
+7. Open RStudio and try to install packages again.
 
 Done.
 
@@ -41,7 +45,8 @@ This is where packages will be installed, so make sure you put is somewhere wher
 It should also be comprised of only base English letters.  
 *Suggestion*: Folder `R_PKGS` in `C:`.
 
-2. ***Open `R` / Rstudio [as admin](https://www.itechtics.com/run-programs-administrator/)***
+2. ***Open `R` / Rstudio [as admin](https://www.itechtics.com/run-programs-administrator/)***  
+Make sure no other windows of R/Rstudio are open.
 
 3. ***Run in R console***  
 
@@ -78,7 +83,8 @@ This should open a file names `Rprofile`. Scroll to the bottom of it.
 #### \MSB ####
 ```
 
-And replace `<REPLACE ME WITH THE NEW PATH>` with the full path to the new folder.
+And replace `<REPLACE ME WITH THE NEW PATH>` with the full path to the new folder.  
+**Note:** that if your pack has any backslashes ("\\", not "/"), they must be doubled. So `C:\R_PKGS` must be `C:\\R_PKGS`.
 
 5. ***Save (`ctrl + S`) and close `R` / Rstudio.***
 
