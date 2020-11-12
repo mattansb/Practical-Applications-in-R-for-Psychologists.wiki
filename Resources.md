@@ -20,6 +20,8 @@
   - [aesthetics cheat sheet](https://drive.google.com/file/d/1Dvul1p6TYH6gWJzZRwpE0YX1dO0hDF-b/view)
   - [theme cheat sheet](https://github.com/isabellabenabaye/ggplot2-reference/blob/master/README.md)
 - [Overview of modelling packages](http://htmlpreview.github.io/?https://github.com/strengejacke/mixed-models-snippets/blob/master/overview_modelling_packages.html)
+  - [Modeling Reaction Times](https://lindeloev.github.io/shiny-rt/)
+  - [Everything is a Linear Model!](https://lindeloev.github.io/tests-as-linear/)
 
 # Advnace Topics
 - **R Markdwon** | [On bookdown.org](https://bookdown.org/yihui/rmarkdown/)
